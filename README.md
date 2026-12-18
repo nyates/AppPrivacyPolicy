@@ -5,7 +5,7 @@ Updated 2026/12/18.
 
 All apps published to the Google Play Store under the account phscodes, including
 
- - Quiz App NP
+ - Quizz App NP
 
  - Mya Quiz App
 
