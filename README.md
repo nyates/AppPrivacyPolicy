@@ -1,21 +1,21 @@
 # AppPrivacyPolicy
 privacy policy for Android apps published as phscodes
 
-Updated 2026/01/05.
+Updated 2026/12/18.
 
 All apps published to the Google Play Store under the account phscodes, including
 
- - Earth Quiz
+ - Quiz App NP
 
- - Food Quiz
+ - Mya Quiz App
 
- - Guess The Lyric Quiz
+ - NFS Quiz App
 
- - ChessQuiz
+ - QuizzAppEL
    
- - World Flag Quiz
+ - Brian's Great Quiz
    
- - NBA History Quiz
+ - Eri QuizAppBSO
 
 shall use and adhere to the following privacy / data policy:
 
